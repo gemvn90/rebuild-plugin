@@ -1,0 +1,61 @@
+{
+  "name": "@nocobase/plugin-data-source-postgres",
+  "displayName": "Data Source: External PostgreSQL",
+  "displayName.zh-CN": "数据源：外部PostgreSQL",
+  "description": "Connect to external PostgreSQL databases as data sources",
+  "description.zh-CN": "连接外部PostgreSQL数据库作为数据源",
+  "version": "1.7.0",
+  "license": "AGPL-3.0",
+  "main": "./dist/server/index.js",
+  "files": [
+    "dist",
+    "client.ts",
+    "server.ts",
+    "README.md"
+  ],
+  "homepage": "https://docs.nocobase.com/handbook/data-source-postgres",
+  "keywords": [
+    "data-sources",
+    "PostgreSQL",
+    "External Database"
+  ],
+  "peerDependencies": {
+    "@nocobase/actions": "1.x",
+    "@nocobase/client": "1.x",
+    "@nocobase/data-source-manager": "1.x",
+    "@nocobase/database": "1.x",
+    "@nocobase/server": "1.x",
+    "@nocobase/test": "1.x"
+  },
+  "pluginAfter": [
+    "@nocobase/plugin-data-source-manager"
+  ],
+  "scripts": {
+    "build": "rimraf dist && tsc && rollup -c"
+  },
+  "devDependencies": {
+    "@ant-design/icons": "5.x",
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-react": "^7.27.1",
+    "@babel/preset-typescript": "^7.27.1",
+    "@formily/antd-v5": "1.x",
+    "@formily/react": "2.x",
+    "@rollup/plugin-babel": "^6.1.0",
+    "@rollup/plugin-commonjs": "^28.0.8",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-typescript": "^12.1.4",
+    "@types/node": "^24.9.0",
+    "antd": "5.x",
+    "react": "18.x",
+    "react-i18next": "^11.15.1",
+    "rimraf": "^6.0.1",
+    "rollup": "^4.52.5",
+    "rollup-plugin-terser": "^7.0.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
